@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.resellhigher/resell-higher",
+  "title": "Resell Higher",
+  "description": "Estimate resale value from a shared photo scan and calculate profit after selling costs.",
+  "version": "1.0.2",
+  "websiteUrl": "https://resellhigher.com/ai-info#assistant",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://resellhigher.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://resellhigher.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gegibson-oss/resell-higher-mcp",
+    "source": "github"
+  }
+}
